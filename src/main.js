@@ -83,11 +83,12 @@ const aboutPhoto = document.getElementById('about-photo')
 const aboutImg = document.getElementById('about-img')
 
 if (aboutPhoto && aboutImg) {
+  const isMobile = window.matchMedia('(max-width: 768px)')
+
   function updateParallax() {
+    if (isMobile.matches) return
     const rect = aboutPhoto.getBoundingClientRect()
-    // Нормализуем: 0 = элемент внизу экрана, 1 = вверху
     const progress = 1 - (rect.top + rect.height) / (window.innerHeight + rect.height)
-    // Сдвигаем изображение от -8% до +8% (итого 16% диапазон, у нас 20% запас)
     const shift = (progress - 0.5) * 40
     aboutImg.style.transform = `translateY(${shift}%)`
   }
