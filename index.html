@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>НА ВЫСОТЕ — Натяжные потолки в Уфе</title>
+  <meta name="description" content="НА ВЫСОТЕ — натяжные потолки в Уфе. Монтаж за 1 день, гарантия 15 лет, цены от 490 руб/м². Замер бесплатно." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;1,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body class="font-sans antialiased">
+
+  <!-- ─── NAV ─────────────────────────────────────────────────────── -->
+  <nav id="nav" class="fixed top-0 left-0 right-0 z-50 flex items-center justify-between px-8 py-5 transition-all duration-500">
+    <a href="#" class="text-xl font-semibold tracking-[0.2em] text-white" id="logo">НА ВЫСОТЕ</a>
+    <ul class="hidden md:flex gap-10 text-sm font-light text-white/70 tracking-wide">
+      <li><a href="#about" class="hover:text-white transition-colors">О нас</a></li>
+      <li><a href="#catalog" class="hover:text-white transition-colors">Коллекции</a></li>
+      <li><a href="#process" class="hover:text-white transition-colors">Процесс</a></li>
+      <li><a href="#contact" class="hover:text-white transition-colors">Контакты</a></li>
+    </ul>
+    <a href="https://t.me/placeholder"
+       target="_blank"
+       class="hidden md:block text-sm font-light text-white/70 hover:text-white transition-colors tracking-wide">
+      Бесплатный замер →
+    </a>
+  </nav>
+
+  <!-- ─── HERO ──────────────────────────────────────────────────────  -->
+  <section id="hero" class="relative h-screen min-h-[640px] overflow-hidden">
+    <img src="/header1.png" class="absolute inset-0 w-full h-full object-cover object-center" alt="Натяжной потолок НА ВЫСОТЕ" />
+    <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent"></div>
+
+    <div class="relative z-10 flex flex-col justify-end h-full pb-20 px-8 md:px-16 lg:px-24">
+      <p class="text-[#c4b8a8] text-xs tracking-[0.3em] uppercase mb-5 font-light">Натяжные потолки · Уфа</p>
+      <h1 class="text-white text-[clamp(3.5rem,9vw,8rem)] font-light leading-[0.92] tracking-tight max-w-4xl">
+        Пространство<br>начинается<br><em class="not-italic font-semibold">сверху</em>
+      </h1>
+      <div class="flex flex-col sm:flex-row gap-4 mt-12">
+        <a href="https://t.me/placeholder"
+           target="_blank"
+           class="inline-flex items-center gap-3 bg-white text-[#1a1a18] px-8 py-4 text-sm font-medium tracking-wide hover:bg-[#f5f0e8] transition-colors">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+          </svg>
+          Рассчитать стоимость
+        </a>
+        <a href="#catalog"
+           class="inline-flex items-center gap-2 text-white/70 hover:text-white text-sm font-light tracking-wide transition-colors px-2 py-4">
+          Смотреть коллекции ↓
+        </a>
+      </div>
+    </div>
+
+    <div class="absolute bottom-8 right-8 md:right-16 text-white/25 text-[10px] tracking-[0.3em] uppercase [writing-mode:vertical-rl]">
+      scroll
+    </div>
+  </section>
+
+  <!-- ─── ABOUT ─────────────────────────────────────────────────────  -->
+  <section id="about" class="bg-[#faf7f2] py-28 px-8 md:px-16 lg:px-24">
+    <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-16 items-center">
+      <div>
+        <p class="text-[#8b7355] text-xs tracking-[0.3em] uppercase mb-7">О компании</p>
+        <h2 class="text-[clamp(2rem,4vw,3.5rem)] font-light leading-[1.1] text-[#1a1a18] max-w-sm">
+          Делаем потолки,<br>
+          <span class="font-semibold">которые остаются.</span>
+        </h2>
+        <p class="mt-7 text-[#6b6460] leading-relaxed font-light max-w-sm text-[15px]">
+          Мы в Уфе с 2015 года. За это время сделали больше 800 объектов — от однушек
+          до офисов и ресторанов. Работаем с теневыми профилями, световыми линиями
+          и скрытыми карнизами — теми решениями, которые превращают потолок
+          в часть архитектуры, а не просто белую плоскость сверху.
+        </p>
+        <a href="#contact"
+           class="inline-block mt-9 text-sm font-medium text-[#1a1a18] tracking-wide border-b border-[#1a1a18]/30 pb-0.5 hover:text-[#8b7355] hover:border-[#8b7355] transition-colors">
+          Узнать стоимость →
+        </a>
+      </div>
+
+      <div class="relative">
+        <div class="aspect-[4/5] overflow-hidden">
+          <img src="/DSC00896.jpg" class="w-full h-full object-cover object-top" alt="Объект НА ВЫСОТЕ" />
+        </div>
+        <div class="absolute -bottom-6 -left-6 bg-white px-6 py-5 shadow-sm">
+          <p class="text-4xl font-light text-[#1a1a18]">15</p>
+          <p class="text-xs text-[#8b7355] tracking-widest mt-1 uppercase">лет гарантии</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── STATS ──────────────────────────────────────────────────── -->
+  <section class="bg-[#1a1a18] py-20 px-8 md:px-16 lg:px-24">
+    <div class="max-w-7xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-10 md:gap-6">
+      <div>
+        <p class="text-[clamp(2.5rem,5vw,4.5rem)] font-light text-white leading-none">800<span class="text-[#8b7355]">+</span></p>
+        <p class="text-[#6b6460] text-sm tracking-wide mt-3 font-light">объектов в Уфе</p>
+      </div>
+      <div>
+        <p class="text-[clamp(2.5rem,5vw,4.5rem)] font-light text-white leading-none">1<span class="text-[#8b7355] text-3xl ml-1">день</span></p>
+        <p class="text-[#6b6460] text-sm tracking-wide mt-3 font-light">на монтаж</p>
+      </div>
+      <div>
+        <p class="text-[clamp(2.5rem,5vw,4.5rem)] font-light text-white leading-none">15<span class="text-[#8b7355]">+</span></p>
+        <p class="text-[#6b6460] text-sm tracking-wide mt-3 font-light">лет гарантии</p>
+      </div>
+      <div>
+        <p class="text-[clamp(2.5rem,5vw,4.5rem)] font-light text-white leading-none">0<span class="text-[#8b7355] text-2xl ml-1">₽</span></p>
+        <p class="text-[#6b6460] text-sm tracking-wide mt-3 font-light">замер и выезд</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── FEATURE ───────────────────────────────────────────────── -->
+  <section class="bg-[#faf7f2] py-28 px-8 md:px-16 lg:px-24">
+    <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-16 items-center">
+      <div class="aspect-[3/4] overflow-hidden order-2 md:order-1">
+        <img src="/DSC00887.jpg" class="w-full h-full object-cover object-center" alt="Детали НА ВЫСОТЕ" />
+      </div>
+
+      <div class="order-1 md:order-2">
+        <p class="text-[#8b7355] text-xs tracking-[0.3em] uppercase mb-7">Почему НА ВЫСОТЕ</p>
+        <h2 class="text-[clamp(2rem,3.5vw,3rem)] font-light leading-[1.1] text-[#1a1a18]">
+          Современный стиль.<br>
+          <span class="font-semibold">Вечная элегантность.</span>
+        </h2>
+
+        <div class="mt-10 space-y-7">
+          <div class="flex gap-5">
+            <span class="text-[#8b7355] text-xl leading-none mt-0.5 shrink-0">—</span>
+            <div>
+              <p class="text-sm font-semibold text-[#1a1a18] tracking-wide">Фиксированная цена по договору</p>
+              <p class="text-[15px] text-[#6b6460] font-light mt-1.5 leading-relaxed">
+                Согласовали — подписали — смонтировали. Цена не изменится.
+              </p>
+            </div>
+          </div>
+          <div class="flex gap-5">
+            <span class="text-[#8b7355] text-xl leading-none mt-0.5 shrink-0">—</span>
+            <div>
+              <p class="text-sm font-semibold text-[#1a1a18] tracking-wide">Полотна европейских брендов</p>
+              <p class="text-[15px] text-[#6b6460] font-light mt-1.5 leading-relaxed">
+                MSD Evolution, Pongs (Германия), Descor — сертифицированные материалы.
+              </p>
+            </div>
+          </div>
+          <div class="flex gap-5">
+            <span class="text-[#8b7355] text-xl leading-none mt-0.5 shrink-0">—</span>
+            <div>
+              <p class="text-sm font-semibold text-[#1a1a18] tracking-wide">Монтаж за 1 день без мусора</p>
+              <p class="text-[15px] text-[#6b6460] font-light mt-1.5 leading-relaxed">
+                Приезжаем утром — к вечеру потолок готов, квартира чистая.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <a href="https://t.me/placeholder"
+           target="_blank"
+           class="inline-flex items-center gap-3 mt-11 bg-[#1a1a18] text-white px-8 py-4 text-sm font-medium tracking-wide hover:bg-[#2d2d2a] transition-colors">
+          Написать в Telegram
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── CATALOG ───────────────────────────────────────────────── -->
+  <section id="catalog" class="bg-[#f0ece4] py-28 px-8 md:px-16 lg:px-24">
+    <div class="max-w-7xl mx-auto">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-14 gap-6">
+        <div>
+          <p class="text-[#8b7355] text-xs tracking-[0.3em] uppercase mb-5">Коллекции</p>
+          <h2 class="text-[clamp(2rem,4vw,3rem)] font-light text-[#1a1a18] leading-[1.1]">
+            Исследуйте нашу<br><span class="font-semibold">коллекцию</span>
+          </h2>
+        </div>
+        <p class="text-[#6b6460] text-[15px] font-light max-w-xs leading-relaxed">
+          Каждый тип потолка создан под определённый характер пространства.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-2 md:grid-cols-3 gap-3 md:gap-4">
+
+        <div class="catalog-card group cursor-pointer"
+             data-title="Матовый" data-desc="Классика без бликов. Скрывает неровности перекрытий, поглощает свет и создаёт уютную атмосферу. Идеален для спальни, детской и гостиной." data-price="от 490 руб/м²">
+          <div class="aspect-[4/5] bg-gradient-to-br from-[#d4c9b8] to-[#bdb2a2] relative overflow-hidden">
+            <img src="/DSC00886.jpg" class="absolute inset-0 w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700" alt="Матовый потолок" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
+            <div class="absolute bottom-0 left-0 p-5">
+              <p class="text-white text-sm font-semibold">Матовый</p>
+              <p class="text-white/60 text-xs mt-1">от 490 руб/м²</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="catalog-card group cursor-pointer"
+             data-title="Теневой профиль" data-desc="Чёрный или белый профиль по периметру создаёт эффект парящего потолка. Лаконично, современно, без лишних деталей." data-price="900 руб/м">
+          <div class="aspect-[4/5] bg-gradient-to-br from-[#b8c4cc] to-[#9aa8b4] relative overflow-hidden">
+            <img src="/DSC00892.jpg" class="absolute inset-0 w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700" alt="Глянцевый потолок" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
+            <div class="absolute bottom-0 left-0 p-5">
+              <p class="text-white text-sm font-semibold">Теневой профиль</p>
+              <p class="text-white/60 text-xs mt-1">900 руб/м</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tall card — тканевый -->
+        <div class="catalog-card group cursor-pointer row-span-2 hidden md:block"
+             data-title="Скрытые карнизы" data-desc="Ниша в натяжном потолке для штор и гардин. Штора уходит в потолок — никаких видимых карнизов, только чистая линия." data-price="3 100 руб/м">
+          <div class="h-full min-h-[420px] bg-gradient-to-br from-[#b8b0a4] to-[#96907e] relative overflow-hidden">
+            <div class="absolute inset-0 group-hover:scale-105 transition-transform duration-700 bg-gradient-to-br from-[#b8b0a4] to-[#96907e]"></div>
+            <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
+            <div class="absolute bottom-0 left-0 p-5">
+              <p class="text-white text-sm font-semibold">Скрытые карнизы</p>
+              <p class="text-white/60 text-xs mt-1">3 100 руб/м</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="catalog-card group cursor-pointer"
+             data-title="Световые линии" data-desc="Встроенные LED-профили в натяжном потолке. Геометрические линии света, которые задают характер всему интерьеру." data-price="3 200 руб/м">
+          <div class="aspect-[4/5] bg-gradient-to-br from-[#2d2820] to-[#1a1510] relative overflow-hidden">
+            <img src="/DSC00873.jpg" class="absolute inset-0 w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700" alt="Потолок с подсветкой" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent"></div>
+            <div class="absolute bottom-0 left-0 p-5">
+              <p class="text-white text-sm font-semibold">Световые линии</p>
+              <p class="text-white/60 text-xs mt-1">3 200 руб/м</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="catalog-card group cursor-pointer"
+             data-title="Парящий потолок" data-desc="Натяжной потолок с теневым зазором по периметру — создаёт визуальный эффект левитации. Элегантно и минималистично." data-price="2 100 руб/м">
+          <div class="aspect-[4/5] bg-gradient-to-br from-[#6b6460] to-[#4a4440] relative overflow-hidden">
+            <img src="/DSC00882.jpg" class="absolute inset-0 w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700" alt="Двухуровневый потолок" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent"></div>
+            <div class="absolute bottom-0 left-0 p-5">
+              <p class="text-white text-sm font-semibold">Парящий потолок</p>
+              <p class="text-white/60 text-xs mt-1">2 100 руб/м</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- mobile: тканевый -->
+        <div class="catalog-card group cursor-pointer md:hidden col-span-2"
+             data-title="Скрытые карнизы" data-desc="Ниша в натяжном потолке для штор и гардин. Штора уходит в потолок — никаких видимых карнизов, только чистая линия." data-price="3 100 руб/м">
+          <div class="aspect-[2/1] bg-gradient-to-br from-[#b8b0a4] to-[#96907e] relative overflow-hidden">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent"></div>
+            <div class="absolute bottom-0 left-0 p-5">
+              <p class="text-white text-sm font-semibold">Скрытые карнизы</p>
+              <p class="text-white/60 text-xs mt-1">3 100 руб/м</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── PROCESS ───────────────────────────────────────────────── -->
+  <section id="process" class="bg-[#faf7f2] py-28 px-8 md:px-16 lg:px-24">
+    <div class="max-w-7xl mx-auto">
+      <div class="mb-16">
+        <p class="text-[#8b7355] text-xs tracking-[0.3em] uppercase mb-5">Как мы работаем</p>
+        <h2 class="text-[clamp(2rem,4vw,3rem)] font-light text-[#1a1a18] leading-[1.1]">
+          Четыре шага до<br><span class="font-semibold">идеального потолка</span>
+        </h2>
+      </div>
+      <div class="grid md:grid-cols-4 gap-10">
+        <div>
+          <p class="text-[#c4b8a8] text-6xl font-light leading-none">01</p>
+          <h3 class="mt-5 text-sm font-semibold text-[#1a1a18] tracking-wide uppercase">Замер</h3>
+          <p class="mt-3 text-[15px] text-[#6b6460] font-light leading-relaxed">Мастер приезжает в удобное время, измеряет и подбирает материалы. Бесплатно.</p>
+        </div>
+        <div>
+          <p class="text-[#c4b8a8] text-6xl font-light leading-none">02</p>
+          <h3 class="mt-5 text-sm font-semibold text-[#1a1a18] tracking-wide uppercase">Договор</h3>
+          <p class="mt-3 text-[15px] text-[#6b6460] font-light leading-relaxed">Фиксируем цену и сроки. Стоимость не изменится после подписания.</p>
+        </div>
+        <div>
+          <p class="text-[#c4b8a8] text-6xl font-light leading-none">03</p>
+          <h3 class="mt-5 text-sm font-semibold text-[#1a1a18] tracking-wide uppercase">Монтаж</h3>
+          <p class="mt-3 text-[15px] text-[#6b6460] font-light leading-relaxed">Устанавливаем за 1 день. Уходим — оставляем чистоту и готовый результат.</p>
+        </div>
+        <div>
+          <p class="text-[#c4b8a8] text-6xl font-light leading-none">04</p>
+          <h3 class="mt-5 text-sm font-semibold text-[#1a1a18] tracking-wide uppercase">Гарантия</h3>
+          <p class="mt-3 text-[15px] text-[#6b6460] font-light leading-relaxed">15 лет на полотно, 3 года на работы. Всё прописано в договоре.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── CTA ───────────────────────────────────────────────────── -->
+  <section id="contact" class="bg-[#1a1a18] py-28 px-8 md:px-16 lg:px-24">
+    <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-16 items-center">
+      <div>
+        <p class="text-[#8b7355] text-xs tracking-[0.3em] uppercase mb-7">Начните сейчас</p>
+        <h2 class="text-[clamp(2.5rem,6vw,5rem)] font-light text-white leading-[0.95]">
+          Поговорим<br>о вашем<br><span class="font-semibold">проекте.</span>
+        </h2>
+        <p class="mt-7 text-white/40 font-light leading-relaxed max-w-sm text-[15px]">
+          Напишите в Telegram — ответим в течение 15 минут и сразу назначим бесплатный замер в удобное время.
+        </p>
+      </div>
+
+      <div class="space-y-3">
+        <a href="https://t.me/placeholder"
+           target="_blank"
+           class="flex items-center justify-between w-full bg-white text-[#1a1a18] px-7 py-5 hover:bg-[#f5f0e8] transition-colors group">
+          <div class="flex items-center gap-4">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="#2AABEE">
+              <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+            </svg>
+            <div>
+              <p class="text-sm font-semibold tracking-wide">Telegram</p>
+              <p class="text-xs text-[#6b6460] mt-0.5">Ответ за 15 минут</p>
+            </div>
+          </div>
+          <span class="text-[#8b7355] group-hover:translate-x-1 transition-transform">→</span>
+        </a>
+
+        <a href="tel:+73472000000"
+           class="flex items-center justify-between w-full border border-white/15 text-white px-7 py-5 hover:border-white/30 transition-colors group">
+          <div class="flex items-center gap-4">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#8b7355" stroke-width="1.5">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" />
+            </svg>
+            <div>
+              <p class="text-sm font-semibold tracking-wide">+7 (347) 200-00-00</p>
+              <p class="text-xs text-white/35 mt-0.5">Ежедневно 8:00 — 21:00</p>
+            </div>
+          </div>
+          <span class="text-white/30 group-hover:translate-x-1 transition-transform">→</span>
+        </a>
+
+        <div class="border border-white/10 px-7 py-5">
+          <p class="text-[10px] text-white/30 tracking-[0.25em] uppercase mb-1.5">Адрес</p>
+          <p class="text-sm text-white/60 font-light">г. Уфа, ул. Ветошникова, 130</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── FOOTER ────────────────────────────────────────────────── -->
+  <footer class="bg-[#111110] py-14 px-8 md:px-16 lg:px-24">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-8">
+      <div>
+        <p class="text-xl font-semibold tracking-[0.2em] text-white">НА ВЫСОТЕ</p>
+        <p class="text-white/25 text-xs mt-2 font-light tracking-wide">Натяжные потолки в Уфе</p>
+      </div>
+      <nav class="flex flex-wrap gap-x-10 gap-y-3 text-xs text-white/25 font-light">
+        <a href="#about" class="hover:text-white/60 transition-colors">О нас</a>
+        <a href="#catalog" class="hover:text-white/60 transition-colors">Коллекции</a>
+        <a href="#process" class="hover:text-white/60 transition-colors">Процесс</a>
+        <a href="#contact" class="hover:text-white/60 transition-colors">Контакты</a>
+      </nav>
+      <p class="text-white/15 text-xs font-light">© 2025 НА ВЫСОТЕ</p>
+    </div>
+  </footer>
+
+  <!-- ─── MODAL ─────────────────────────────────────────────────── -->
+  <div id="modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4">
+    <div class="absolute inset-0 bg-black/70 backdrop-blur-sm" id="modal-backdrop"></div>
+    <div class="relative bg-[#faf7f2] max-w-md w-full p-8 md:p-10">
+      <button id="modal-close" class="absolute top-5 right-5 text-[#6b6460] hover:text-[#1a1a18] text-2xl leading-none font-light">×</button>
+      <p class="text-[#8b7355] text-xs tracking-[0.3em] uppercase mb-3">Коллекция НА ВЫСОТЕ</p>
+      <h3 id="modal-title" class="text-2xl font-semibold text-[#1a1a18]"></h3>
+      <p id="modal-desc" class="mt-4 text-[#6b6460] font-light leading-relaxed text-[15px]"></p>
+      <p id="modal-price" class="mt-5 text-xl font-semibold text-[#1a1a18]"></p>
+      <a id="modal-cta"
+         href="https://t.me/placeholder"
+         target="_blank"
+         class="inline-flex items-center gap-2 mt-7 bg-[#1a1a18] text-white px-7 py-3.5 text-sm font-medium hover:bg-[#2d2d2a] transition-colors">
+        Рассчитать стоимость →
+      </a>
+    </div>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
